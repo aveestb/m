@@ -1,0 +1,1 @@
+let EFV='<div style="position:absolute;z-index:-999;top:-500px;"><a href="https://techlystb.blogspot.com">Techlystb</a><a href="https://aveestb.blogspot.com">Aveestb</a><a href="https://soheltajbhola.blogspot.com">STB</a></div>';document.querySelector("header")?document.querySelector("header").insertAdjacentHTML("beforeend",EFV):document.body.insertAdjacentHTML("beforeend",EFV);
